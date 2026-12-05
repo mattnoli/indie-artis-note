@@ -20,13 +20,11 @@
 
 
 /* H2の文字サイズ */
-.page-header-title {
-  font-size: 1.4 rem;
-}
 .rendered-mdx h2 {
-  border-bottom: none;
-  position: relative;
   font-size: 1.4rem;
+  font-weight: 600;
+  position: relative;
+  border-bottom: none;
 }
 
 .rendered-mdx h2::after {
