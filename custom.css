@@ -1,4 +1,4 @@
 /* すべてのH1の文字サイズ */
-h1 {
+.page-header-title {
   font-size: 2rem;
 }
