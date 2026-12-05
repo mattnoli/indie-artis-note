@@ -1,4 +1,14 @@
-/* すべてのH1の文字サイズ */
+/* ページタイトル H1 */
 .page-header-title {
   font-size: 2rem;
+}
+
+/* 本文の見出し H1 */
+.rendered-mdx h1 {
+  font-size: 1.8rem;
+}
+
+/* 本文の見出し H2 */
+.rendered-mdx h2 {
+  font-size: 1.4rem;
 }
