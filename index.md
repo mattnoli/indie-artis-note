@@ -6,7 +6,7 @@
 
 ## Branches of （見本）
 
-- [[Action Game Maker G]] — テスト
+- [[GUI・画面構成]] — テスト
 - [[Metaphysics]] — the study of reality, being, and existence
 
 
