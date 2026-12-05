@@ -22,7 +22,7 @@
 /* H2の文字サイズ */
 /* H2 見出し */
 .rendered-mdx h2 {
-  font-size: 1.1rem !important;
+  font-size: 1.25rem !important;
   font-weight: 600 !important;
   border-bottom: none !important;
   position: relative;
@@ -30,7 +30,7 @@
 
 /* H2 見出し内のリンク文字 */
 .rendered-mdx h2 a.heading-link {
-  font-size: 1.1rem !important;
+  font-size: 1.25rem !important;
   font-weight: 600 !important;
 }
 
