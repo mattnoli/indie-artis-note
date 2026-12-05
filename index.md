@@ -1,6 +1,8 @@
-# Game Craft Note｜ ゲーム作りノート by Tiki
+# Game Craft Note
+## ゲーム作りノート by Tiki
 
-A connected reference for exploring the history and core questions of philosophy. Navigate by branch, by thinker, or by concept — every entry links outward.
+- Game Craft Note ｜ゲーム作りノート  by Tiki Artis
+- Action Game Maker G（アクションゲームツクールG）やGodotを中心に、ゲーム制作の学習記録、機能の調査、実験や検証結果をまとめるノート。私的マニュアルを目指しますが、誰かのためになればと公開します。
 
 ## Branches of （見本）
 
