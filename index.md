@@ -6,20 +6,16 @@
 
 ## Branches of （見本）
 
-- [[Epistemology]] — the study of knowledge and justified belief
+- [[Action Game Maker G]] — テスト
 - [[Metaphysics]] — the study of reality, being, and existence
-- [[Ethics]] — the study of morality and how to live well
-- [[Logic]] — the study of valid reasoning and argument
-- [[Aesthetics]] — the study of beauty, art, and taste
-- [[Political Philosophy]] — the study of justice, authority, and society
+
 
 ## （現在見本）
 
 | リンク | 見出し | 内容 |
 |---|---|---|
 | [[Socrates]] | Classical Greek | Dialectic method, the examined life |
-| [[Plato]] | Classical Greek | [[The Forms]], the ideal state |
-| [[Aristotle]] | Classical Greek | [[Logic]], [[Virtue Ethics]], empiricism |
+
 
 ## 外部リンク
 - [Action Game Maker公式 チュートリアル V2.0～](https://guild.rpgmakerofficial.com/t/topic/2806)
