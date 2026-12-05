@@ -1,4 +1,6 @@
+---
 title: AGMGの画面構成
+---
 
 # Action Game Maker G
 
