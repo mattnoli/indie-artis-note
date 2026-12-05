@@ -1,4 +1,4 @@
-# Philosophy Wiki
+# Game Craft Note｜ ゲーム作りノート by Tiki
 
 A connected reference for exploring the history and core questions of philosophy. Navigate by branch, by thinker, or by concept — every entry links outward.
 
