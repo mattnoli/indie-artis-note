@@ -1,6 +1,6 @@
-# AGMG GUI
+# GUI・画面構成
 
-Action Game Maker Gの画面構成や操作方法を記録するページです。
+Action Game Maker G（アクションゲームツクールG）の画面構成や操作方法を記録するページです。
 
 ## 記録内容
 
