@@ -6,15 +6,16 @@
 
 ## 一覧
 
-- [GUI・画面構成](./AGM_G/GUI/)— テスト
-- [[ビジュアルスクリプト]] — the study of reality, being, and existence
+- [GUI・画面構成](./AGM_G/GUI/)— 画面構成概要
+- [GUI・これはどこ？](./AGM_G/GUI/)— (現在未作成)
+- [[ビジュアルスクリプト]] — (現在未作成)
 
 
-## （現在見本）
+## 項目リンク（現在見本）
 
 | リンク | 見出し | 内容 |
 |---|---|---|
-| [[Socrates]] | Classical Greek | Dialectic method, the examined life |
+| [[項目名]] | Classical Greek | Dialectic method, the examined life |
 
 
 ## 外部リンク
