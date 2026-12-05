@@ -4,10 +4,6 @@
   --font-heading: "Noto Sans JP", sans-serif;
 }
 
-.prose h1 {
-  border-bottom: 1px solid #cccccc;
-  padding-bottom: 10px;
-}
 /* ページタイトル H1 */
 .page-header-title {
   font-size: 2rem;
@@ -16,6 +12,8 @@
 /* 本文の見出し H1 */
 .rendered-mdx h1 {
   font-size: 1.8rem;
+  border-bottom: 1px solid #cccccc;
+  padding-bottom: 10px;
 }
 
 
