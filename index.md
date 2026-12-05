@@ -1,4 +1,4 @@
-# 【TOP】Game Craft Note
+# ［TOP］Game Craft Note
 ## ゲーム作りノート by Tiki
 
 - Game Craft Note ｜ゲーム作りノート  by Tiki Artis
