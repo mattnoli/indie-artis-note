@@ -1,11 +1,14 @@
 {
   "logo": "🏛️",
   "nav": {
-    "title": "Philosophy Wiki"
+    "title": "Game Craft Note by Tiki"
   },
   "favicon": "🏛️",
   "showSidebar": true,
-  "title": "Philosophy Wiki",
+  "title": "Game Craft Note by Tik",
+  "sidebar": {
+    "orderBy": "title"
+  }
   "theme": {
     "theme": "letterpress@0.1.6"
   }
