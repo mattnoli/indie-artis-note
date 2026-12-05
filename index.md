@@ -20,4 +20,3 @@
 
 ## 外部リンク
 - [Action Game Maker公式 チュートリアル V2.0～](https://guild.rpgmakerofficial.com/t/topic/2806)
-
