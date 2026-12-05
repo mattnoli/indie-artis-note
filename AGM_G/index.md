@@ -1,5 +1,5 @@
 ---
-title: アクツクG
+title: アクションゲームツクールG
 ---
 
 # Action Game Maker G
