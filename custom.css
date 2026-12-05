@@ -10,6 +10,7 @@
 
 
 /* H2の文字サイズ */
-.rendered-mdx h2 {
-  font-size: 1.2rem;
+.rendered-mdx h2,
+.rendered-mdx h2 .heading-link {
+  font-size: 1.2rem !important;
 }
