@@ -7,6 +7,8 @@
 /* ページタイトル H1 */
 .page-header-title {
   font-size: 2rem;
+  border-bottom: 1px solid #888888;
+  padding-bottom: 10px;
 }
 
 /* 本文の見出し H1 */
