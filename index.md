@@ -4,10 +4,10 @@
 - Game Craft Note ｜ゲーム作りノート  by Tiki Artis
 - Action Game Maker G（アクションゲームツクールG）やGodotを中心に、ゲーム制作の学習記録、機能の調査、実験や検証結果をまとめるノートです。私的マニュアルを目指しますが、同じ道を行くどなたかのためにもしなればと公開します。
 
-## Branches of （見本）
+## 一覧
 
-- [GUI・画面構成](/GUI・画面構成/) — テスト
-- [[Metaphysics]] — the study of reality, being, and existence
+- [GUI・画面構成](./AGMG/GUI・画面構成/)— テスト
+- [[ビジュアルスクリプト]] — the study of reality, being, and existence
 
 
 ## （現在見本）
