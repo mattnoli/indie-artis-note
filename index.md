@@ -6,7 +6,7 @@
 
 ## 一覧
 
-- [GUI・画面構成](./AGM_G/GUI・画面構成/)— テスト
+- [GUI・画面構成](./AGM_G/GUI/)— テスト
 - [[ビジュアルスクリプト]] — the study of reality, being, and existence
 
 
