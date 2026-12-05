@@ -8,7 +8,8 @@
   font-size: 1.8rem;
 }
 
-/* 本文の見出し H2 */
+
+/* H2の文字サイズ */
 .rendered-mdx h2 {
-  font-size: 1.4rem;
+  font-size: 1.2rem;
 }
