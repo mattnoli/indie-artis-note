@@ -23,6 +23,7 @@
 .rendered-mdx h2 {
   border-bottom: none;
   position: relative;
+  font-size: 1.8rem;
 }
 
 .rendered-mdx h2::after {
