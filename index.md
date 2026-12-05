@@ -21,9 +21,6 @@
 | [[Plato]] | Classical Greek | [[The Forms]], the ideal state |
 | [[Aristotle]] | Classical Greek | [[Logic]], [[Virtue Ethics]], empiricism |
 
-## Core Concepts
-
-- [[The Forms]] — Plato's theory of abstract perfect universals
-- [[Allegory of the Cave]] — Plato's metaphor for enlightenment and illusion
-- [[Categorical Imperative]] — Kant's supreme principle of morality
+## 外部リンク
+- [Action Game Maker公式 チュートリアル V2.0～](https://guild.rpgmakerofficial.com/t/topic/2806)
 
