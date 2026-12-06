@@ -1,5 +1,9 @@
 ---
 title: アクションゲームツクールG
+tags:
+  - AGMG
+  - カメラ
+  - 画面表示
 ---
 
 # Action Game Maker G
