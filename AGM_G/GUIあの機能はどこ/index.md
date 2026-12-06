@@ -3,7 +3,8 @@ title: GUIあの機能は？
 tags:
   - GUI
   - ツクールモード
-  - 画面構成
+  - 逆引き
+  - メニュー
 ---
 # GUIあの機能はどこ？
 Action Game Maker G（アクションゲームツクールG）の逆引きです。
