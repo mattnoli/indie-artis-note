@@ -42,3 +42,23 @@
   border-bottom: 1px solid #678;
   margin-top: 0.3em;
 }
+
+/* ページタイトルエリア */
+.rendered-mdx > header {
+  background: #f5f7fa;
+  border: none;
+  border-left: 4px solid #64748b;
+  border-radius: 0 8px 8px 0;
+  padding: 1.4rem 1.8rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+/* タイトル文字 */
+.rendered-mdx > header h1 {
+  font-size: 1.8rem;
+  font-weight: 650;
+  letter-spacing: -0.03em;
+  color: #263445;
+  margin: 0;
+}
